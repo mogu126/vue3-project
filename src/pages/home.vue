@@ -8,28 +8,28 @@ import CourseList from "@/components/CourseList.vue";
 
 <template>
   <div class="w-full">
-    <!-- {/* 海报图 */} -->
+    <!-- {/* Banner Image */} -->
     <img
       src="https://file.xdclass.net/video/2023/banner/618/QD.gif"
       class="w-[100%] h-full"
     />
-    <!-- {/* 头部导航 */} -->
+    <!-- {/* Header Navigation */} -->
     <div class="shadow mb-[10px]">
       <div class="w-[1200px] mx-auto">
         <Header />
       </div>
     </div>
-    <!-- {/* 主要内容部分 */} -->
+    <!-- {/* Main Content Section */} -->
     <div class="w-[1200px] mx-auto mt-4 mb-4">
       <div class="flex items-center justify-between">
-        <!-- 分类导航 -->
+        <!-- Category Navigation -->
         <Classify />
-        <!-- 轮播图 -->
+        <!-- Carousel -->
         <Swiper />
-        <!-- 新人福利 -->
+        <!-- New User Benefits -->
         <UserOrUnlogin />
       </div>
-      <!-- {/* 课程分类列表 */} -->
+      <!-- {/* Course Category List */} -->
       <CourseList />
     </div>
   </div>

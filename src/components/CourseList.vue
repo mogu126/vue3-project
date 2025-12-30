@@ -9,9 +9,9 @@ onMounted(async () => {
     const response = await axios.get(
       "https://api-v2.xdclass.net/api/card/v1/list"
     );
-    data.value = response.data.data; // 将请求到的数据赋值给cards
+    data.value = response.data.data; // Assign the requested data to cards
   } catch (err) {
-    console.error(err); // 打印错误信息到控制台
+    console.error(err); // Print error message to console
   }
 });
 </script>

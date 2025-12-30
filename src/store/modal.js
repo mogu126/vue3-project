@@ -2,16 +2,16 @@ import { defineStore } from "pinia";
 import { ref } from "vue";
 
 export const useModalStore = defineStore("modal", () => {
-  // 注册弹窗状态
+  // Register modal status
   const regVisible = ref(false);
-  // 登录弹窗状态
+  // Login modal status
   const loginVisible = ref(false);
 
-  // 修改注册弹窗状态
+  // Toggle register modal visibility
   const switchRegVisible = () => {
     regVisible.value = !regVisible.value;
   };
-  // 修改登录弹窗状态
+  // Toggle login modal visibility
   const switchLoginVisible = () => (loginVisible.value = !loginVisible.value);
   return {
     regVisible,

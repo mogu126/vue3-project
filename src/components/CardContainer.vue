@@ -5,7 +5,7 @@ const props = defineProps(["title", "summay", "productList"]);
 
 <template>
   <div>
-    <!-- 标题+描述 -->
+    <!-- Title + Description -->
     <div class="flex items-center">
       <img
         class="w-5 h-5"
@@ -18,7 +18,7 @@ const props = defineProps(["title", "summay", "productList"]);
       </div>
     </div>
 
-    <!-- 课程产品列表 -->
+    <!-- Course Product List -->
     <div class="flex items-center">
       <div class="mt-3 flex gap-5">
         <Card v-for="item in props.productList" :key="index" :card="item" />
